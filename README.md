@@ -46,17 +46,17 @@ If you have an authoritative source to add, please open an issue/PR.
 | Chinese | 中文 | 1935 |
 | Portuguese | Português | 1900 |
 | Korean | 한국어 | 1760 |
-| Tagalog | Tagalog | 854 |
+| Tagalog | Tagalog | 855 |
 | Arabic | العربية | 347 |
 | Polish | Polski | 298 |
-| Hindi | हिन्दी | 237 |
+| Hindi | हिन्दी | 238 |
 | Hungarian | Magyar | 216 |
 | Hebrew | עברית | 171 |
 | Swedish | Svenska | 142 |
 | Norwegian | Norsk | 136 |
 | Dutch | Nederlands | 106 |
-| Thai | ไทย | 95 |
-| Indonesian | Bahasa Indonesia | 88 |
+| Thai | ไทย | 100 |
+| Indonesian | Bahasa Indonesia | 90 |
 | Russian | Русский | 79 |
 | Danish | Dansk | 63 |
 | Finnish | Suomi | 16 |
