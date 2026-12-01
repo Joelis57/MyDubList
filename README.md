@@ -45,7 +45,7 @@ If you have an authoritative source to add, please open an issue/PR.
 | Italian | Italiano | 2464 |
 | Chinese | 中文 | 1936 |
 | Portuguese | Português | 1900 |
-| Korean | 한국어 | 1781 |
+| Korean | 한국어 | 1788 |
 | Tagalog | Tagalog | 855 |
 | Arabic | العربية | 347 |
 | Polish | Polski | 298 |
