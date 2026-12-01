@@ -40,7 +40,7 @@ If you have an authoritative source to add, please open an issue/PR.
 |---|---:|---:|
 | English | English | 5626 |
 | Spanish | Español | 3282 |
-| German | Deutsch | 3133 |
+| German | Deutsch | 3134 |
 | French | Français | 2590 |
 | Italian | Italiano | 2464 |
 | Chinese | 中文 | 1936 |
