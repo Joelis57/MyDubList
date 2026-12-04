@@ -41,7 +41,7 @@ If you have an authoritative source to add, please open an issue/PR.
 | English | English | 5628 |
 | Spanish | Español | 3283 |
 | German | Deutsch | 3135 |
-| French | Français | 2591 |
+| French | Français | 2592 |
 | Italian | Italiano | 2465 |
 | Chinese | 中文 | 1936 |
 | Portuguese | Português | 1901 |
