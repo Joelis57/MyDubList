@@ -53,10 +53,10 @@ If you have an authoritative source to add, please open an issue/PR.
 | Hungarian | Magyar | 216 |
 | Hebrew | עברית | 171 |
 | Swedish | Svenska | 142 |
-| Norwegian | Norsk | 136 |
+| Norwegian | Norsk | 137 |
 | Dutch | Nederlands | 106 |
-| Thai | ไทย | 100 |
-| Indonesian | Bahasa Indonesia | 90 |
+| Thai | ไทย | 101 |
+| Indonesian | Bahasa Indonesia | 92 |
 | Russian | Русский | 79 |
 | Danish | Dansk | 63 |
 | Finnish | Suomi | 16 |
