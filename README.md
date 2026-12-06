@@ -56,7 +56,7 @@ If you have an authoritative source to add, please open an issue/PR.
 | Norwegian | Norsk | 137 |
 | Dutch | Nederlands | 106 |
 | Thai | ไทย | 101 |
-| Indonesian | Bahasa Indonesia | 92 |
+| Indonesian | Bahasa Indonesia | 93 |
 | Russian | Русский | 79 |
 | Danish | Dansk | 63 |
 | Finnish | Suomi | 16 |
