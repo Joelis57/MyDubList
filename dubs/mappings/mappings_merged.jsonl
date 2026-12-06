@@ -17393,7 +17393,7 @@
 {"mal_id":44047,"anilist_id":122520,"kitsu_id":43781,"animeschedule_id":"tian-huang"}
 {"mal_id":44048,"anilist_id":179778,"anisearch_id":20013,"animeschedule_id":"zetsumetsu-kigu-shun-2020"}
 {"mal_id":44050,"anilist_id":126662,"anisearch_id":15696,"animeschedule_id":"gundam-build-divers-battlogue"}
-{"mal_id":44053,"anilist_id":120268,"animeschedule_id":"hua-jianghu-zhi-gui-yexing-part-2"}
+{"mal_id":44053,"anilist_id":120268,"animeschedule_id":"hua-jianghu-gui-yexing"}
 {"mal_id":44055,"anilist_id":126288,"ann_id":24453,"kitsu_id":44575,"hianime_id":"sasaki-to-miyano-17364","anisearch_id":16249,"animeschedule_id":"sasaki-to-miyano"}
 {"mal_id":44056,"anilist_id":126831,"ann_id":23834,"kitsu_id":43828,"anisearch_id":15779,"animeschedule_id":"tokyo-gambo"}
 {"mal_id":44059,"anilist_id":126287,"kitsu_id":43749,"animeschedule_id":"puparia"}
@@ -22726,7 +22726,7 @@
 {"mal_id":59804,"anilist_id":180832,"kitsu_id":49613,"anisearch_id":19592}
 {"mal_id":59806,"kitsu_id":49245}
 {"mal_id":59807,"anilist_id":180947,"kitsu_id":49199,"animeschedule_id":"transformers-40th-shuunen-kinen-special-movie"}
-{"mal_id":59817,"anilist_id":186714,"ann_id":33520,"kitsu_id":49204,"anisearch_id":20614,"animeschedule_id":"girls-band-cry-naa-mirai"}
+{"mal_id":59817,"anilist_id":186714,"ann_id":33520,"kitsu_id":49204,"anisearch_id":20614,"animeschedule_id":"girls-band-cry-seishun-kyousoukyouku"}
 {"mal_id":59819,"anilist_id":181078,"ann_id":33522,"kitsu_id":49198,"hianime_id":"bye-bye-earth-season-2-19564","anisearch_id":19590,"animeschedule_id":"bye-bye-earth-2nd-season"}
 {"mal_id":59820,"anilist_id":179126,"ann_id":31557,"anisearch_id":19655,"animeschedule_id":"elf-san-wa-yaserarenai-specials"}
 {"mal_id":59825,"anilist_id":183478,"kitsu_id":49213,"animeschedule_id":"undead"}
@@ -23378,7 +23378,7 @@
 {"mal_id":61458,"kitsu_id":49862}
 {"mal_id":61461,"anilist_id":193296,"kitsu_id":49849,"anisearch_id":20979,"animeschedule_id":"tenkaichi"}
 {"mal_id":61462,"anilist_id":206844,"anisearch_id":19926,"animeschedule_id":"pan-no-akachan"}
-{"mal_id":61469,"anilist_id":210482,"ann_id":35638,"anisearch_id":21986,"animeschedule_id":"jojo-no-kimyou-na-bouken-part-7-steel-ball-run"}
+{"mal_id":61469,"anilist_id":210482,"ann_id":35638,"anisearch_id":21986,"animeschedule_id":"jojo-no-kimyou-na-bouken-4th-6th-stage"}
 {"mal_id":61483,"anilist_id":190569,"ann_id":35665,"anisearch_id":21044,"animeschedule_id":"tenmaku-no-jaadugar"}
 {"mal_id":61485,"anilist_id":191374,"animeschedule_id":"jigu-eui-juin-eun-goyang-ida"}
 {"mal_id":61491,"anilist_id":193242,"anisearch_id":20553,"animeschedule_id":"chibizenji-sensei-inokori-kougiroku"}
@@ -24458,3 +24458,7 @@
 {"mal_id":65608,"animeschedule_id":"kuru-hi-mo-neko-me-waku"}
 {"mal_id":65613,"anilist_id":220558,"anisearch_id":22138,"animeschedule_id":"koudo-ni-hattatsu-shita-igaku-wa-mahou-to-kubetsu-ga-tsukanai"}
 {"mal_id":65614,"anilist_id":220559,"animeschedule_id":"esper-mami-2027"}
+{"mal_id":65616,"animeschedule_id":"uchuu-senkan-yamato-kanketsu-hen-zero-mugen-kouro"}
+{"mal_id":65617,"animeschedule_id":"jump-shorts"}
+{"mal_id":65620,"animeschedule_id":"doom-breaker"}
+{"mal_id":65622,"animeschedule_id":"sotsugyou-album-no-kanojo-tachi"}
