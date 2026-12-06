@@ -43,7 +43,7 @@ If you have an authoritative source to add, please open an issue/PR.
 | German | Deutsch | 3135 |
 | French | Français | 2592 |
 | Italian | Italiano | 2465 |
-| Chinese | 中文 | 1936 |
+| Chinese | 中文 | 1937 |
 | Portuguese | Português | 1902 |
 | Korean | 한국어 | 1794 |
 | Tagalog | Tagalog | 855 |
