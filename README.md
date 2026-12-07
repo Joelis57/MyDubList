@@ -39,13 +39,13 @@ If you have an authoritative source to add, please open an issue/PR.
 | Language | Native name | Dubbed |
 |---|---:|---:|
 | English | English | 5628 |
-| Spanish | Español | 3284 |
+| Spanish | Español | 3285 |
 | German | Deutsch | 3135 |
 | French | Français | 2592 |
 | Italian | Italiano | 2465 |
 | Chinese | 中文 | 1937 |
-| Portuguese | Português | 1902 |
-| Korean | 한국어 | 1794 |
+| Portuguese | Português | 1903 |
+| Korean | 한국어 | 1822 |
 | Tagalog | Tagalog | 855 |
 | Arabic | العربية | 347 |
 | Polish | Polski | 298 |
