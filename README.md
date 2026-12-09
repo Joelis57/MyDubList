@@ -48,7 +48,7 @@ If you have an authoritative source to add, please open an issue/PR.
 | Korean | 한국어 | 1827 |
 | Tagalog | Tagalog | 855 |
 | Arabic | العربية | 347 |
-| Polish | Polski | 298 |
+| Polish | Polski | 300 |
 | Hindi | हिन्दी | 238 |
 | Hungarian | Magyar | 216 |
 | Hebrew | עברית | 171 |
