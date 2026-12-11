@@ -22315,7 +22315,7 @@
 {"mal_id":58837,"anilist_id":177518,"ann_id":32725,"kitsu_id":48836,"anisearch_id":19999,"animeschedule_id":"odekake-kozame-shin-series"}
 {"mal_id":58844,"anilist_id":177602,"ann_id":32724,"kitsu_id":48894,"anisearch_id":19347,"animeschedule_id":"harinezumi-no-luchika"}
 {"mal_id":58845,"ann_id":12329,"anisearch_id":3134}
-{"mal_id":58849,"anilist_id":187361,"ann_id":32730,"animeschedule_id":"garena-free-fire"}
+{"mal_id":58849,"anilist_id":187361,"ann_id":32730,"anisearch_id":19301,"animeschedule_id":"garena-free-fire"}
 {"mal_id":58850,"anilist_id":142039,"ann_id":22261,"anisearch_id":8134,"animeschedule_id":"fujiko-fujio-no-kiteretsu-daihyakka"}
 {"mal_id":58853,"anilist_id":177552,"ann_id":32732,"kitsu_id":48857,"hianime_id":"medaka-kuroiwa-is-impervious-to-my-charms-19442","anisearch_id":19303,"animeschedule_id":"kuroiwa-medaka-ni-watashi-no-kawaii-ga-tsuujinai"}
 {"mal_id":58854,"anilist_id":177581,"ann_id":32731,"kitsu_id":48871,"anisearch_id":19302,"animeschedule_id":"kinoko-inu"}
@@ -24174,6 +24174,7 @@
 {"mal_id":63835,"anilist_id":176922}
 {"mal_id":63836,"anilist_id":148829}
 {"mal_id":63846,"anilist_id":209981}
+{"mal_id":63850,"anisearch_id":21360}
 {"mal_id":63851,"anilist_id":210157,"ann_id":38861,"anisearch_id":21419,"animeschedule_id":"love-live-hasunosora-jogakuin-school-idol-club"}
 {"mal_id":63858,"anilist_id":187596,"anisearch_id":21718,"animeschedule_id":"animecanvas-concept-movie"}
 {"mal_id":63859,"anilist_id":209962,"anisearch_id":21941}
@@ -24375,7 +24376,7 @@
 {"mal_id":65015,"anilist_id":216939,"animeschedule_id":"kami-sama-gakkou-no-ochikobore"}
 {"mal_id":65024,"anilist_id":217013,"anisearch_id":21973,"animeschedule_id":"yomi-no-tsugai-2nd-season"}
 {"mal_id":65025,"anisearch_id":21977,"animeschedule_id":"neko-to-ryuu-2nd-season"}
-{"mal_id":65032,"anilist_id":217070,"animeschedule_id":"futsutsuka-na-akujo-dewa-gozaimasu-ga-suuguu-chouso-torikae-den-part-2"}
+{"mal_id":65032,"anilist_id":217070,"anisearch_id":21976,"animeschedule_id":"futsutsuka-na-akujo-dewa-gozaimasu-ga-suuguu-chouso-torikae-den-part-2"}
 {"mal_id":65037,"anilist_id":217136,"animeschedule_id":"grand-blue-4th-season"}
 {"mal_id":65047,"animeschedule_id":"katainaka-no-ossan-kensei-ni-naru-3rd-season"}
 {"mal_id":65050,"anilist_id":216558,"ann_id":40527,"animeschedule_id":"odeholo"}
@@ -24388,7 +24389,7 @@
 {"mal_id":65073,"anilist_id":217333,"animeschedule_id":"hell-mode-yarikomizuki-no-gamer-wa-hai-settei-no-isekai-de-musou-suru-s-kyuu-dungeon-kouryaku-hen"}
 {"mal_id":65076,"anilist_id":217427,"animeschedule_id":"mairimashita-iruma-kun-movie"}
 {"mal_id":65077,"anilist_id":217434,"animeschedule_id":"mushoku-tensei-iii-isekai-ittara-honki-dasu-part-2"}
-{"mal_id":65078,"animeschedule_id":"monster-strike-mera-death-shinigami-to-boku-no-ijou-na-koi"}
+{"mal_id":65078,"anisearch_id":21994,"animeschedule_id":"monster-strike-mera-death-shinigami-to-boku-no-ijou-na-koi"}
 {"mal_id":65080,"anilist_id":217457,"anisearch_id":21991,"animeschedule_id":"houkago-no-idol-ni-wa-himitsu-ga-aru"}
 {"mal_id":65083,"anilist_id":217460,"animeschedule_id":"liar-game-2nd-season"}
 {"mal_id":65087,"anilist_id":217578,"animeschedule_id":"seirei-gensouki-3"}

@@ -38,11 +38,11 @@ If you have an authoritative source to add, please open an issue/PR.
 <!-- LANG-STATS:START -->
 | Language | Native name | Dubbed |
 |---|---:|---:|
-| English | English | 5628 |
+| English | English | 5629 |
 | Spanish | Español | 3291 |
 | German | Deutsch | 3135 |
-| French | Français | 2592 |
-| Italian | Italiano | 2465 |
+| French | Français | 2593 |
+| Italian | Italiano | 2466 |
 | Chinese | 中文 | 1937 |
 | Portuguese | Português | 1904 |
 | Korean | 한국어 | 1830 |

@@ -13470,6 +13470,7 @@
 {"mal_id":58837,"anisearch_id":19999}
 {"mal_id":58844,"anisearch_id":19347}
 {"mal_id":58845,"anisearch_id":3134}
+{"mal_id":58849,"anisearch_id":19301}
 {"mal_id":58850,"anisearch_id":8134}
 {"mal_id":58853,"anisearch_id":19303}
 {"mal_id":58854,"anisearch_id":19302}
@@ -14389,6 +14390,7 @@
 {"mal_id":63830,"anisearch_id":21503}
 {"mal_id":63832,"anisearch_id":21357}
 {"mal_id":63833,"anisearch_id":21361}
+{"mal_id":63850,"anisearch_id":21360}
 {"mal_id":63851,"anisearch_id":21419}
 {"mal_id":63858,"anisearch_id":21718}
 {"mal_id":63859,"anisearch_id":21941}
@@ -14505,8 +14507,10 @@
 {"mal_id":65009,"anisearch_id":21981}
 {"mal_id":65024,"anisearch_id":21973}
 {"mal_id":65025,"anisearch_id":21977}
+{"mal_id":65032,"anisearch_id":21976}
 {"mal_id":65052,"anisearch_id":21993}
 {"mal_id":65053,"anisearch_id":22010}
+{"mal_id":65078,"anisearch_id":21994}
 {"mal_id":65080,"anisearch_id":21991}
 {"mal_id":65103,"anisearch_id":22017}
 {"mal_id":65118,"anisearch_id":22023}
