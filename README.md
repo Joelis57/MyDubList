@@ -41,11 +41,11 @@ If you have an authoritative source to add, please open an issue/PR.
 | English | English | 5629 |
 | Spanish | Español | 3292 |
 | German | Deutsch | 3135 |
-| French | Français | 2594 |
+| French | Français | 2595 |
 | Italian | Italiano | 2466 |
-| Chinese | 中文 | 1937 |
+| Chinese | 中文 | 1938 |
 | Portuguese | Português | 1905 |
-| Korean | 한국어 | 1835 |
+| Korean | 한국어 | 1839 |
 | Tagalog | Tagalog | 855 |
 | Arabic | العربية | 347 |
 | Polish | Polski | 300 |
