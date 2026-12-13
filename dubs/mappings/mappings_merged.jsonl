@@ -23004,7 +23004,7 @@
 {"mal_id":60521,"ann_id":34172,"kitsu_id":49779,"anisearch_id":20095}
 {"mal_id":60522,"anilist_id":185542,"ann_id":34175,"kitsu_id":49410,"anisearch_id":19951,"animeschedule_id":"gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-ii"}
 {"mal_id":60523,"anilist_id":185544,"ann_id":34176,"kitsu_id":49407,"anisearch_id":19953,"animeschedule_id":"tsuihousha-shokudou-e-youkoso"}
-{"mal_id":60525,"anilist_id":185543,"ann_id":34177,"kitsu_id":49409,"animeschedule_id":"nozomanu-fushi-no-boukensha-2nd-season"}
+{"mal_id":60525,"anilist_id":185543,"ann_id":34177,"kitsu_id":49409,"anisearch_id":19950,"animeschedule_id":"nozomanu-fushi-no-boukensha-2nd-season"}
 {"mal_id":60526,"anilist_id":137680,"animeschedule_id":"quanqiu-gao-wu"}
 {"mal_id":60529,"anilist_id":185832,"animeschedule_id":"yongheng-jian-zu"}
 {"mal_id":60531,"anilist_id":185575,"ann_id":34182,"anisearch_id":19949,"animeschedule_id":"bukiyou-na-senpai"}
@@ -24341,7 +24341,7 @@
 {"mal_id":64726,"anilist_id":214650,"animeschedule_id":"mato-seihei-no-slave-3"}
 {"mal_id":64737,"anilist_id":214749,"animeschedule_id":"dokagui-daisuki-mochizuki-san"}
 {"mal_id":64744,"ann_id":39997,"animeschedule_id":"josemaru"}
-{"mal_id":64746,"anilist_id":215695,"ann_id":38273,"animeschedule_id":"komadori-mofmof-parade"}
+{"mal_id":64746,"anilist_id":215695,"ann_id":38273,"anisearch_id":22152,"animeschedule_id":"komadori-mofmof-parade"}
 {"mal_id":64751,"anilist_id":214854,"ann_id":40413,"anisearch_id":21893,"animeschedule_id":"destiny-unchain-online"}
 {"mal_id":64756,"ann_id":20170315113441}
 {"mal_id":64768,"anilist_id":214863,"ann_id":40423,"animeschedule_id":"akuyaku-no-ending-wa-shi-nomi"}
@@ -24467,5 +24467,7 @@
 {"mal_id":65658,"anilist_id":220665,"animeschedule_id":"onegai-aipri-2nd-season"}
 {"mal_id":65663,"anilist_id":220760,"animeschedule_id":"sekigan-sekiwan-sekkyaku-no-majutsushi"}
 {"mal_id":65675,"anilist_id":220817,"animeschedule_id":"yancha-gal-no-anjou-san"}
-{"mal_id":65680,"anilist_id":220827,"animeschedule_id":"ogami-tsumiki-to-kinichijou"}
+{"mal_id":65680,"anilist_id":220827,"anisearch_id":22148,"animeschedule_id":"ogami-tsumiki-to-kinichijou"}
 {"mal_id":65682,"anilist_id":220835,"animeschedule_id":"maydare-tensei-monogatari"}
+{"mal_id":65692,"anisearch_id":22156}
+{"mal_id":65694,"anisearch_id":22155}
