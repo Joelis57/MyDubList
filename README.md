@@ -38,15 +38,15 @@ If you have an authoritative source to add, please open an issue/PR.
 <!-- LANG-STATS:START -->
 | Language | Native name | Dubbed |
 |---|---:|---:|
-| English | English | 5630 |
-| Spanish | Español | 3292 |
+| English | English | 5629 |
+| Spanish | Español | 3291 |
 | German | Deutsch | 3135 |
 | French | Français | 2595 |
-| Italian | Italiano | 2466 |
+| Italian | Italiano | 2465 |
 | Chinese | 中文 | 1938 |
 | Portuguese | Português | 1905 |
 | Korean | 한국어 | 1857 |
-| Tagalog | Tagalog | 855 |
+| Tagalog | Tagalog | 856 |
 | Arabic | العربية | 347 |
 | Polish | Polski | 300 |
 | Hindi | हिन्दी | 238 |
