@@ -53,7 +53,7 @@ If you have an authoritative source to add, please open an issue/PR.
 | Hungarian | Magyar | 216 |
 | Hebrew | עברית | 171 |
 | Swedish | Svenska | 142 |
-| Norwegian | Norsk | 137 |
+| Norwegian | Norsk | 138 |
 | Dutch | Nederlands | 106 |
 | Thai | ไทย | 101 |
 | Indonesian | Bahasa Indonesia | 93 |
