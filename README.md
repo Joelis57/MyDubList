@@ -42,7 +42,7 @@ If you have an authoritative source to add, please open an issue/PR.
 | Spanish | Español | 3304 |
 | German | Deutsch | 3148 |
 | French | Français | 2608 |
-| Italian | Italiano | 2471 |
+| Italian | Italiano | 2470 |
 | Chinese | 中文 | 1938 |
 | Portuguese | Português | 1905 |
 | Korean | 한국어 | 1877 |
