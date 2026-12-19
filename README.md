@@ -38,14 +38,14 @@ If you have an authoritative source to add, please open an issue/PR.
 <!-- LANG-STATS:START -->
 | Language | Native name | Dubbed |
 |---|---:|---:|
-| English | English | 5650 |
+| English | English | 5651 |
 | Spanish | Español | 3304 |
 | German | Deutsch | 3148 |
 | French | Français | 2608 |
 | Italian | Italiano | 2470 |
-| Chinese | 中文 | 1938 |
+| Chinese | 中文 | 1939 |
 | Portuguese | Português | 1905 |
-| Korean | 한국어 | 1877 |
+| Korean | 한국어 | 1881 |
 | Tagalog | Tagalog | 856 |
 | Arabic | العربية | 347 |
 | Polish | Polski | 301 |
