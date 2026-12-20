@@ -18034,7 +18034,7 @@
 {"mal_id":48828,"anilist_id":142049,"kitsu_id":48875,"anisearch_id":15873,"animeschedule_id":"smile-smile-ship-start"}
 {"mal_id":48829,"anilist_id":154978,"kitsu_id":48003,"animeschedule_id":"ichiban-kuji-natsume-yuujinchou-nyanko-sensei-to-hana-shirabe"}
 {"mal_id":48830,"anilist_id":133124,"ann_id":24331,"kitsu_id":44651,"anisearch_id":13918,"animeschedule_id":"free-the-final-stroke-kouhen"}
-{"mal_id":48832,"anilist_id":210309,"ann_id":24341,"animeschedule_id":"cherry-and-virgin"}
+{"mal_id":48832,"anilist_id":210309,"ann_id":24341,"anisearch_id":16260,"animeschedule_id":"cherry-and-virgin"}
 {"mal_id":48842,"anilist_id":133175,"ann_id":24345,"kitsu_id":44511,"hianime_id":"the-dawn-of-the-witch-17983","anisearch_id":16224,"animeschedule_id":"mahoutsukai-reimeiki"}
 {"mal_id":48843,"anilist_id":130653,"kitsu_id":44703,"anisearch_id":16028}
 {"mal_id":48844,"anilist_id":121477,"kitsu_id":44652,"animeschedule_id":"wo-zhen-de-meiyong-mie"}
@@ -23231,7 +23231,7 @@
 {"mal_id":61119,"anilist_id":187508,"ann_id":35075,"anisearch_id":20294,"animeschedule_id":"duel-masters-lost-boukyaku-no-taiyou"}
 {"mal_id":61120,"anilist_id":184756,"ann_id":34885,"anisearch_id":20832,"animeschedule_id":"king-of-prism-your-endless-call-mi-nna-kirameki-prism-tours"}
 {"mal_id":61122,"animeschedule_id":"okashi-na-okashi-na-hoshi-no-kuni"}
-{"mal_id":61125,"anilist_id":187261,"ann_id":34910,"animeschedule_id":"haikyuu-bakemono-tachi-no-iku-tokoro"}
+{"mal_id":61125,"anilist_id":187261,"ann_id":34910,"anisearch_id":20300,"animeschedule_id":"haikyuu-bakemono-tachi-no-iku-tokoro"}
 {"mal_id":61126,"anilist_id":187260,"ann_id":34913,"kitsu_id":49607,"anisearch_id":20227,"animeschedule_id":"kimi-ga-shinu-made-koi-wo-shitai"}
 {"mal_id":61127,"kitsu_id":49601}
 {"mal_id":61128,"anilist_id":187264,"ann_id":34914,"hianime_id":"jack-of-all-trades-party-of-none-20333","anisearch_id":20236,"animeschedule_id":"yuusha-party-wo-oidasareta-kiyoubinbou"}
@@ -24280,7 +24280,7 @@
 {"mal_id":64463,"anilist_id":213477,"ann_id":40131,"anisearch_id":21745,"animeschedule_id":"youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-5th-season"}
 {"mal_id":64466,"anilist_id":213498,"ann_id":40135,"anisearch_id":21747,"animeschedule_id":"nabe-ni-tama-wo-ukenagara"}
 {"mal_id":64467,"anilist_id":213497,"ann_id":40134,"anisearch_id":21746,"animeschedule_id":"sudachi-no-maoujou"}
-{"mal_id":64468,"anilist_id":213507,"animeschedule_id":"gokigen-you-ikkyoku-ikaga"}
+{"mal_id":64468,"anilist_id":213507,"anisearch_id":21750,"animeschedule_id":"gokigen-you-ikkyoku-ikaga"}
 {"mal_id":64481,"anilist_id":213580,"animeschedule_id":"shuumatsu-no-walkure-iv"}
 {"mal_id":64482,"anilist_id":213579,"animeschedule_id":"snowball-earth-2nd-season"}
 {"mal_id":64484,"anilist_id":213581,"animeschedule_id":"kanojo-okarishimasu-6"}
@@ -24338,7 +24338,7 @@
 {"mal_id":64718,"anilist_id":214703,"ann_id":40470,"anisearch_id":21895,"animeschedule_id":"ghost-meets-gal"}
 {"mal_id":64724,"anilist_id":217391,"anisearch_id":21903}
 {"mal_id":64725,"anilist_id":214855,"anisearch_id":21884,"animeschedule_id":"fate-grand-order-fujimaru-ritsuka-wa-wakaranai-season-4"}
-{"mal_id":64726,"anilist_id":214650,"animeschedule_id":"mato-seihei-no-slave-3"}
+{"mal_id":64726,"anilist_id":214650,"anisearch_id":21882,"animeschedule_id":"mato-seihei-no-slave-3"}
 {"mal_id":64731,"anilist_id":214725,"animeschedule_id":"digimon-ao-no-akashi"}
 {"mal_id":64737,"anilist_id":214749,"animeschedule_id":"dokagui-daisuki-mochizuki-san"}
 {"mal_id":64744,"ann_id":39997,"anisearch_id":22028,"animeschedule_id":"josemaru"}
@@ -24438,10 +24438,12 @@
 {"mal_id":65351,"anilist_id":221348,"animeschedule_id":"spy-x-family-movie-2"}
 {"mal_id":65362,"anilist_id":219752,"animeschedule_id":"ore-no-shibou-flag-ga-todomaru-tokoro-wo-shiranai"}
 {"mal_id":65412,"anilist_id":219798,"animeschedule_id":"nanatsuya-shinobu-no-housekibako"}
+{"mal_id":65422,"anisearch_id":22174}
 {"mal_id":65423,"anilist_id":219505,"animeschedule_id":"peropero-sparkles"}
 {"mal_id":65437,"anilist_id":219866,"anisearch_id":22103,"animeschedule_id":"isekai-douraku-ni-akitara"}
 {"mal_id":65450,"anilist_id":219904,"animeschedule_id":"re-zero-kara-hajimeru-isekai-seikatsu-5"}
 {"mal_id":65463,"anilist_id":219960,"animeschedule_id":"diamond-no-kouzai"}
+{"mal_id":65485,"anisearch_id":22173}
 {"mal_id":65488,"anilist_id":220078,"animeschedule_id":"mamahaha-dakedo-musume-ga-kawaisugiru"}
 {"mal_id":65494,"anilist_id":220106,"anisearch_id":22109,"animeschedule_id":"jimoto-no-ijimekko-tachi-ni-shikaeshi-shiyou-to-shitara-betsu-no-tatakai-ga-hajimatta"}
 {"mal_id":65495,"animeschedule_id":"duel-masters-lost-shitsuraku-no-duel"}
@@ -24482,6 +24484,7 @@
 {"mal_id":65712,"anilist_id":220957,"anisearch_id":22157,"animeschedule_id":"futsuu-no-keion-bu"}
 {"mal_id":65737,"anilist_id":220983,"anisearch_id":22161,"animeschedule_id":"exorcist-no-kiyoshi-kun"}
 {"mal_id":65758,"anilist_id":221027,"anisearch_id":22162,"animeschedule_id":"haru-no-arashi-to-monster"}
+{"mal_id":65766,"anisearch_id":22175}
 {"mal_id":65767,"anilist_id":221169,"animeschedule_id":"ochikobore-eishi-minarai-no-shounen-jitsu-wa-saikyou-saiaku-no-ansatsusha"}
 {"mal_id":65775,"anilist_id":221222,"anisearch_id":22167,"animeschedule_id":"mado-2027"}
 {"mal_id":65778,"anilist_id":221229,"anisearch_id":22168,"animeschedule_id":"hoshitabi-shounen"}

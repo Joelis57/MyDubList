@@ -38,7 +38,7 @@ If you have an authoritative source to add, please open an issue/PR.
 <!-- LANG-STATS:START -->
 | Language | Native name | Dubbed |
 |---|---:|---:|
-| English | English | 5651 |
+| English | English | 5652 |
 | Spanish | Español | 3304 |
 | German | Deutsch | 3148 |
 | French | Français | 2609 |
