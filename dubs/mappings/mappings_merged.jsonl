@@ -17393,7 +17393,7 @@
 {"mal_id":44047,"anilist_id":122520,"kitsu_id":43781,"animeschedule_id":"tian-huang"}
 {"mal_id":44048,"anilist_id":179778,"anisearch_id":20013,"animeschedule_id":"zetsumetsu-kigu-shun-2020"}
 {"mal_id":44050,"anilist_id":126662,"anisearch_id":15696,"animeschedule_id":"gundam-build-divers-battlogue"}
-{"mal_id":44053,"anilist_id":120268,"animeschedule_id":"hua-jianghu-gui-yexing"}
+{"mal_id":44053,"anilist_id":120268,"animeschedule_id":"hua-jianghu-zhi-gui-yexing-part-2"}
 {"mal_id":44055,"anilist_id":126288,"ann_id":24453,"kitsu_id":44575,"hianime_id":"sasaki-to-miyano-17364","anisearch_id":16249,"animeschedule_id":"sasaki-to-miyano"}
 {"mal_id":44056,"anilist_id":126831,"ann_id":23834,"kitsu_id":43828,"anisearch_id":15779,"animeschedule_id":"tokyo-gambo"}
 {"mal_id":44059,"anilist_id":126287,"kitsu_id":43749,"animeschedule_id":"puparia"}
@@ -24375,6 +24375,7 @@
 {"mal_id":65007,"anilist_id":217577,"ann_id":40548,"anisearch_id":22027}
 {"mal_id":65009,"anilist_id":216895,"anisearch_id":21981,"animeschedule_id":"aoki-denshou-welsh-and-shedar"}
 {"mal_id":65015,"anilist_id":216939,"animeschedule_id":"kami-sama-gakkou-no-ochikobore"}
+{"mal_id":65023,"animeschedule_id":"tougen-anki-nikko-kegon-no-taki-hen-part-2"}
 {"mal_id":65024,"anilist_id":217013,"anisearch_id":21973,"animeschedule_id":"yomi-no-tsugai-2nd-season"}
 {"mal_id":65025,"anisearch_id":21977,"animeschedule_id":"neko-to-ryuu-2nd-season"}
 {"mal_id":65032,"anilist_id":217070,"anisearch_id":21976,"animeschedule_id":"futsutsuka-na-akujo-dewa-gozaimasu-ga-suuguu-chouso-torikae-den-part-2"}
@@ -24484,4 +24485,5 @@
 {"mal_id":65767,"anilist_id":221169,"animeschedule_id":"ochikobore-eishi-minarai-no-shounen-jitsu-wa-saikyou-saiaku-no-ansatsusha"}
 {"mal_id":65775,"anilist_id":221222,"anisearch_id":22167,"animeschedule_id":"mado-2027"}
 {"mal_id":65778,"anilist_id":221229,"anisearch_id":22168,"animeschedule_id":"hoshitabi-shounen"}
-{"mal_id":65785,"anisearch_id":22170}
+{"mal_id":65785,"anisearch_id":22170,"animeschedule_id":"last-boss-shoujo-akari-watashi-yori-tsuyoi-yatsu-ni-ai-ni-gendai-ni-iku"}
+{"mal_id":65786,"animeschedule_id":"boku-no-hero-academia-the-movie-5"}
