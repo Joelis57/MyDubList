@@ -669,7 +669,7 @@
 {"mal_id":727,"anilist_id":727,"ann_id":1401,"kitsu_id":655,"anisearch_id":1348,"animeschedule_id":"kingyo-chuuihou"}
 {"mal_id":729,"anilist_id":729,"ann_id":1756,"kitsu_id":656,"anisearch_id":3532,"animeschedule_id":"hiatari-ryoukou"}
 {"mal_id":730,"anilist_id":730,"ann_id":4109,"kitsu_id":657,"anisearch_id":138,"animeschedule_id":"houkago-no-shokuinshitsu"}
-{"mal_id":731,"anilist_id":731,"ann_id":2391,"kitsu_id":658,"animeschedule_id":"interstella-5555-the-5tory-of-the-5ecret-5tar-5ystem"}
+{"mal_id":731,"anilist_id":731,"ann_id":2391,"kitsu_id":658,"anisearch_id":2823,"animeschedule_id":"interstella-5555-the-5tory-of-the-5ecret-5tar-5ystem"}
 {"mal_id":732,"anilist_id":732,"ann_id":654,"kitsu_id":659,"hianime_id":"vampire-hunter-d-3202","anisearch_id":570,"animeschedule_id":"vampire-hunter-d"}
 {"mal_id":733,"anilist_id":733,"ann_id":1061,"kitsu_id":660,"hianime_id":"kizuna-16420","anisearch_id":1074,"animeschedule_id":"kizuna"}
 {"mal_id":734,"anilist_id":734,"ann_id":2986,"kitsu_id":661,"anisearch_id":2098,"animeschedule_id":"kizuna-koi-no-kara-sawagi"}
@@ -24386,7 +24386,7 @@
 {"mal_id":65053,"anilist_id":217008,"anisearch_id":22010,"animeschedule_id":"shin-oishinbo"}
 {"mal_id":65066,"anilist_id":197620,"animeschedule_id":"sekiro-no-defeat"}
 {"mal_id":65069,"anilist_id":217317,"animeschedule_id":"elf-sensei-no-toilet-wa-doko-desu-ka"}
-{"mal_id":65070,"anilist_id":217330,"animeschedule_id":"tensei-shitara-slime-datta-ken-clayman-revenge"}
+{"mal_id":65070,"anilist_id":217330,"anisearch_id":21985,"animeschedule_id":"tensei-shitara-slime-datta-ken-clayman-revenge"}
 {"mal_id":65071,"anilist_id":217329,"animeschedule_id":"kore-kaite-shine-2nd-season"}
 {"mal_id":65072,"anilist_id":206244,"animeschedule_id":"luo-xiaohei-zhan-ji-xue-qian-pian"}
 {"mal_id":65073,"anilist_id":217333,"animeschedule_id":"hell-mode-yarikomizuki-no-gamer-wa-hai-settei-no-isekai-de-musou-suru-s-kyuu-dungeon-kouryaku-hen"}
@@ -24496,3 +24496,4 @@
 {"mal_id":65794,"anilist_id":221347,"animeschedule_id":"dandadan-movie"}
 {"mal_id":65799,"anilist_id":221356,"animeschedule_id":"tank-chair-2nd-season"}
 {"mal_id":65806,"anilist_id":221430,"animeschedule_id":"yoku-aru-reijou-tensei-dato-omotta-noni"}
+{"mal_id":65816,"anisearch_id":22186}

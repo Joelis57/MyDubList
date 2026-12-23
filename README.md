@@ -39,10 +39,10 @@ If you have an authoritative source to add, please open an issue/PR.
 | Language | Native name | Dubbed |
 |---|---:|---:|
 | English | English | 5654 |
-| Spanish | Español | 3304 |
-| German | Deutsch | 3148 |
-| French | Français | 2609 |
-| Italian | Italiano | 2471 |
+| Spanish | Español | 3306 |
+| German | Deutsch | 3149 |
+| French | Français | 2610 |
+| Italian | Italiano | 2472 |
 | Chinese | 中文 | 1939 |
 | Portuguese | Português | 1905 |
 | Korean | 한국어 | 1885 |
