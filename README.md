@@ -38,13 +38,13 @@ If you have an authoritative source to add, please open an issue/PR.
 <!-- LANG-STATS:START -->
 | Language | Native name | Dubbed |
 |---|---:|---:|
-| English | English | 5654 |
+| English | English | 5655 |
 | Spanish | Español | 3306 |
 | German | Deutsch | 3149 |
 | French | Français | 2610 |
 | Italian | Italiano | 2472 |
 | Chinese | 中文 | 1940 |
-| Portuguese | Português | 1905 |
+| Portuguese | Português | 1907 |
 | Korean | 한국어 | 1886 |
 | Tagalog | Tagalog | 856 |
 | Arabic | العربية | 347 |
