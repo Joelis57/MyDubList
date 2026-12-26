@@ -9404,6 +9404,7 @@
 {"mal_id":34905,"anisearch_id":12217}
 {"mal_id":34914,"anisearch_id":12237}
 {"mal_id":34915,"anisearch_id":12226}
+{"mal_id":34924,"anisearch_id":11974}
 {"mal_id":34926,"anisearch_id":11837}
 {"mal_id":34927,"anisearch_id":12231}
 {"mal_id":34928,"anisearch_id":12315}
@@ -9604,6 +9605,7 @@
 {"mal_id":35528,"anisearch_id":11914}
 {"mal_id":35540,"anisearch_id":12449}
 {"mal_id":35541,"anisearch_id":12692}
+{"mal_id":35545,"anisearch_id":12178}
 {"mal_id":35557,"anisearch_id":12451}
 {"mal_id":35558,"anisearch_id":12481}
 {"mal_id":35559,"anisearch_id":12476}
@@ -10416,9 +10418,11 @@
 {"mal_id":38062,"anisearch_id":13770}
 {"mal_id":38063,"anisearch_id":14538}
 {"mal_id":38068,"anisearch_id":14319}
+{"mal_id":38069,"anisearch_id":12334}
 {"mal_id":38070,"anisearch_id":12195}
 {"mal_id":38071,"anisearch_id":12294}
 {"mal_id":38072,"anisearch_id":12295}
+{"mal_id":38073,"anisearch_id":12297}
 {"mal_id":38074,"anisearch_id":12296}
 {"mal_id":38075,"anisearch_id":14504}
 {"mal_id":38078,"anisearch_id":17786}
@@ -10975,6 +10979,7 @@
 {"mal_id":40134,"anisearch_id":14977}
 {"mal_id":40136,"anisearch_id":14514}
 {"mal_id":40137,"anisearch_id":14467}
+{"mal_id":40139,"anisearch_id":11810}
 {"mal_id":40141,"anisearch_id":18553}
 {"mal_id":40143,"anisearch_id":15239}
 {"mal_id":40145,"anisearch_id":14866}
@@ -11156,6 +11161,7 @@
 {"mal_id":40761,"anisearch_id":15056}
 {"mal_id":40762,"anisearch_id":14933}
 {"mal_id":40763,"anisearch_id":14797}
+{"mal_id":40765,"anisearch_id":11643}
 {"mal_id":40768,"anisearch_id":14889}
 {"mal_id":40769,"anisearch_id":14885}
 {"mal_id":40776,"anisearch_id":14832}
@@ -11425,6 +11431,7 @@
 {"mal_id":42106,"anisearch_id":14903}
 {"mal_id":42128,"anisearch_id":14956}
 {"mal_id":42129,"anisearch_id":15361}
+{"mal_id":42139,"anisearch_id":13078}
 {"mal_id":42143,"anisearch_id":15303}
 {"mal_id":42156,"anisearch_id":15282}
 {"mal_id":42161,"anisearch_id":16361}
@@ -11685,6 +11692,7 @@
 {"mal_id":44616,"anisearch_id":15820}
 {"mal_id":44746,"anisearch_id":10415}
 {"mal_id":44807,"anisearch_id":15867}
+{"mal_id":44829,"anisearch_id":12017}
 {"mal_id":44848,"anisearch_id":15869}
 {"mal_id":44881,"anisearch_id":15821}
 {"mal_id":44931,"anisearch_id":15828}
@@ -11692,6 +11700,7 @@
 {"mal_id":44942,"anisearch_id":15822}
 {"mal_id":44961,"anisearch_id":15827}
 {"mal_id":44983,"anisearch_id":15917}
+{"mal_id":45043,"anisearch_id":13576}
 {"mal_id":45055,"anisearch_id":15830}
 {"mal_id":45207,"anisearch_id":15866}
 {"mal_id":45425,"anisearch_id":15853}
@@ -11959,6 +11968,7 @@
 {"mal_id":49164,"anisearch_id":16389}
 {"mal_id":49165,"anisearch_id":16385}
 {"mal_id":49179,"anisearch_id":16997}
+{"mal_id":49182,"anisearch_id":13041}
 {"mal_id":49184,"anisearch_id":16475}
 {"mal_id":49199,"anisearch_id":21531}
 {"mal_id":49200,"anisearch_id":16489}
@@ -12310,6 +12320,7 @@
 {"mal_id":50955,"anisearch_id":17065}
 {"mal_id":50958,"anisearch_id":17578}
 {"mal_id":50963,"anisearch_id":17110}
+{"mal_id":50972,"anisearch_id":6788}
 {"mal_id":50983,"anisearch_id":20758}
 {"mal_id":50985,"anisearch_id":17109}
 {"mal_id":50993,"anisearch_id":17153}
@@ -12553,6 +12564,8 @@
 {"mal_id":52460,"anisearch_id":17517}
 {"mal_id":52461,"anisearch_id":17549}
 {"mal_id":52470,"anisearch_id":13800}
+{"mal_id":52471,"anisearch_id":14273}
+{"mal_id":52473,"anisearch_id":11668}
 {"mal_id":52480,"anisearch_id":17546}
 {"mal_id":52481,"anisearch_id":17544}
 {"mal_id":52482,"anisearch_id":17545}
@@ -12725,6 +12738,7 @@
 {"mal_id":53633,"anisearch_id":17860}
 {"mal_id":53634,"anisearch_id":18030}
 {"mal_id":53642,"anisearch_id":20056}
+{"mal_id":53653,"anisearch_id":13362}
 {"mal_id":53655,"anisearch_id":18058}
 {"mal_id":53670,"anisearch_id":17970}
 {"mal_id":53671,"anisearch_id":17899}
@@ -12775,6 +12789,7 @@
 {"mal_id":53888,"anisearch_id":17953}
 {"mal_id":53889,"anisearch_id":17955}
 {"mal_id":53890,"anisearch_id":18101}
+{"mal_id":53893,"anisearch_id":14943}
 {"mal_id":53910,"anisearch_id":7348}
 {"mal_id":53911,"anisearch_id":16770}
 {"mal_id":53912,"anisearch_id":17959}
@@ -13282,6 +13297,7 @@
 {"mal_id":57567,"anisearch_id":18941}
 {"mal_id":57584,"anisearch_id":18945}
 {"mal_id":57590,"anisearch_id":18977}
+{"mal_id":57591,"anisearch_id":3078}
 {"mal_id":57592,"anisearch_id":18974}
 {"mal_id":57600,"anisearch_id":19167}
 {"mal_id":57609,"anisearch_id":18985}
@@ -14093,6 +14109,7 @@
 {"mal_id":62024,"anisearch_id":20743}
 {"mal_id":62031,"anisearch_id":20759}
 {"mal_id":62037,"anisearch_id":20747}
+{"mal_id":62038,"anisearch_id":17283}
 {"mal_id":62039,"anisearch_id":21134}
 {"mal_id":62046,"anisearch_id":20669}
 {"mal_id":62048,"anisearch_id":20789}
@@ -14125,6 +14142,7 @@
 {"mal_id":62187,"anisearch_id":20811}
 {"mal_id":62188,"anisearch_id":20814}
 {"mal_id":62193,"anisearch_id":20813}
+{"mal_id":62207,"anisearch_id":10485}
 {"mal_id":62231,"anisearch_id":20954}
 {"mal_id":62233,"anisearch_id":20817}
 {"mal_id":62238,"anisearch_id":20707}
@@ -14542,6 +14560,7 @@
 {"mal_id":65259,"anisearch_id":22074}
 {"mal_id":65300,"anisearch_id":22086}
 {"mal_id":65302,"anisearch_id":22087}
+{"mal_id":65318,"anisearch_id":22090}
 {"mal_id":65323,"anisearch_id":22095}
 {"mal_id":65325,"anisearch_id":22092}
 {"mal_id":65326,"anisearch_id":22093}
@@ -14566,3 +14585,4 @@
 {"mal_id":65778,"anisearch_id":22168}
 {"mal_id":65785,"anisearch_id":22170}
 {"mal_id":65816,"anisearch_id":22186}
+{"mal_id":65927,"anisearch_id":22191}

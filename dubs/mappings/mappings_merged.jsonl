@@ -12752,7 +12752,7 @@
 {"mal_id":34915,"anilist_id":98310,"ann_id":19884,"kitsu_id":13755,"anisearch_id":12226,"animeschedule_id":"the-idolm-ster-side-m"}
 {"mal_id":34918,"kitsu_id":40635}
 {"mal_id":34919,"kitsu_id":40636}
-{"mal_id":34924,"kitsu_id":13405}
+{"mal_id":34924,"kitsu_id":13405,"anisearch_id":11974}
 {"mal_id":34925,"anilist_id":102910,"kitsu_id":41517,"animeschedule_id":"butten-monogatari"}
 {"mal_id":34926,"anilist_id":102912,"kitsu_id":13403,"anisearch_id":11837,"animeschedule_id":"shinran-shounin-to-ousha-jou-no-higeki"}
 {"mal_id":34927,"anilist_id":98421,"ann_id":19316,"kitsu_id":13577,"anisearch_id":12231,"animeschedule_id":"rilu-rilu-fairilu-mahou-no-kagami"}
@@ -13162,7 +13162,7 @@
 {"mal_id":35541,"anilist_id":109870,"kitsu_id":40582,"anisearch_id":12692,"animeschedule_id":"turning-mecard"}
 {"mal_id":35542,"anilist_id":109871,"kitsu_id":40583,"animeschedule_id":"turning-mecard-w"}
 {"mal_id":35543,"anilist_id":128977,"kitsu_id":40585,"animeschedule_id":"turning-mecard-w-season-2"}
-{"mal_id":35545,"kitsu_id":40584}
+{"mal_id":35545,"kitsu_id":40584,"anisearch_id":12178}
 {"mal_id":35551,"anilist_id":110633,"kitsu_id":40791,"animeschedule_id":"eievui-to-colorful-friends"}
 {"mal_id":35552,"kitsu_id":40792}
 {"mal_id":35553,"kitsu_id":13864}
@@ -14717,11 +14717,11 @@
 {"mal_id":38066,"kitsu_id":41910}
 {"mal_id":38067,"anilist_id":117395,"kitsu_id":41911,"animeschedule_id":"harukana-receive-yokoku"}
 {"mal_id":38068,"anilist_id":110693,"kitsu_id":41912,"anisearch_id":14319,"animeschedule_id":"poputepipikku-kinen"}
-{"mal_id":38069,"anilist_id":104465,"animeschedule_id":"yi-kong-zhi-dian"}
+{"mal_id":38069,"anilist_id":104465,"anisearch_id":12334,"animeschedule_id":"yi-kong-zhi-dian"}
 {"mal_id":38070,"anilist_id":163828,"anisearch_id":12195,"animeschedule_id":"kkoma-bus-tayo-1"}
 {"mal_id":38071,"anilist_id":188055,"anisearch_id":12294,"animeschedule_id":"kkoma-bus-tayo-2"}
 {"mal_id":38072,"anilist_id":188056,"anisearch_id":12295,"animeschedule_id":"kkoma-bus-tayo-3"}
-{"mal_id":38073,"anilist_id":188057,"kitsu_id":41913,"animeschedule_id":"kkoma-bus-tayo-ui-ace-guchuljakjeon"}
+{"mal_id":38073,"anilist_id":188057,"kitsu_id":41913,"anisearch_id":12297,"animeschedule_id":"kkoma-bus-tayo-ui-ace-guchuljakjeon"}
 {"mal_id":38074,"anilist_id":188058,"anisearch_id":12296,"animeschedule_id":"kkoma-bus-tayo-4"}
 {"mal_id":38075,"anilist_id":188066,"anisearch_id":14504,"animeschedule_id":"titipo-titipo"}
 {"mal_id":38077,"kitsu_id":41914}
@@ -15837,7 +15837,7 @@
 {"mal_id":40134,"anilist_id":124337,"kitsu_id":42810,"anisearch_id":14977,"animeschedule_id":"mahoutsukai-no-yome-gakuin-hen"}
 {"mal_id":40136,"anilist_id":110613,"ann_id":22528,"kitsu_id":42911,"anisearch_id":14514,"animeschedule_id":"oda-cinnamon-nobunaga"}
 {"mal_id":40137,"anilist_id":110615,"ann_id":22347,"kitsu_id":42879,"anisearch_id":14467,"animeschedule_id":"arp-backstage-pass"}
-{"mal_id":40139,"anilist_id":130254,"animeschedule_id":"konoha-kaseki-no-natsu"}
+{"mal_id":40139,"anilist_id":130254,"anisearch_id":11810,"animeschedule_id":"konoha-kaseki-no-natsu"}
 {"mal_id":40140,"kitsu_id":42490}
 {"mal_id":40141,"anilist_id":121720,"anisearch_id":18553,"animeschedule_id":"deluxe-da-yo-kaishain"}
 {"mal_id":40142,"ann_id":19838,"kitsu_id":43919}
@@ -16195,7 +16195,7 @@
 {"mal_id":40761,"kitsu_id":42940,"anisearch_id":15056}
 {"mal_id":40762,"anilist_id":113864,"kitsu_id":42963,"anisearch_id":14933,"animeschedule_id":"keishicho-tokumu-bu-tokushu-kyoaku-han-taisaku-shitsu-dai-nana-ka-tokunana-ova-file-0-5"}
 {"mal_id":40763,"anilist_id":113470,"ann_id":22906,"kitsu_id":42885,"hianime_id":"show-by-rock-mashumairesh-4031","anisearch_id":14797,"animeschedule_id":"show-by-rock-mashumairesh"}
-{"mal_id":40765,"anilist_id":122980,"animeschedule_id":"underdog"}
+{"mal_id":40765,"anilist_id":122980,"anisearch_id":11643,"animeschedule_id":"underdog"}
 {"mal_id":40768,"anilist_id":113863,"ann_id":23024,"kitsu_id":43399,"anisearch_id":14889,"animeschedule_id":"gaina-tamager"}
 {"mal_id":40769,"kitsu_id":42852,"hianime_id":"rifle-is-beautiful-recap-9217","anisearch_id":14885}
 {"mal_id":40776,"anilist_id":113538,"ann_id":23165,"kitsu_id":42938,"anisearch_id":14832,"animeschedule_id":"haikyuu-to-the-top-2"}
@@ -16743,6 +16743,7 @@
 {"mal_id":42129,"anilist_id":119258,"ann_id":23539,"kitsu_id":43343,"anisearch_id":15361,"animeschedule_id":"bem-become-human"}
 {"mal_id":42132,"anilist_id":109483,"kitsu_id":43264,"animeschedule_id":"benghuai-xing-he"}
 {"mal_id":42136,"kitsu_id":43342}
+{"mal_id":42139,"anisearch_id":13078}
 {"mal_id":42141,"anilist_id":119254,"kitsu_id":43573}
 {"mal_id":42142,"kitsu_id":43329}
 {"mal_id":42143,"anilist_id":119321,"ann_id":23478,"kitsu_id":43244,"hianime_id":"aya-to-majo-15647","anisearch_id":15303,"animeschedule_id":"aya-to-majo"}
@@ -17577,6 +17578,7 @@
 {"mal_id":44814,"anilist_id":186753,"animeschedule_id":"duo-bao-xing-yun-xing-da-dian-ying-jin-gu-bang-chuan-qi"}
 {"mal_id":44815,"anilist_id":186754,"animeschedule_id":"duo-bao-xing-yun-xing-da-dian-ying-jin-gu-bang-chuan-qi-2-sha-seng-de-ni-xi"}
 {"mal_id":44816,"anilist_id":131223,"animeschedule_id":"shenmi-shijie-lixian-ji-4"}
+{"mal_id":44829,"anisearch_id":12017}
 {"mal_id":44833,"kitsu_id":48497}
 {"mal_id":44836,"anilist_id":109196,"kitsu_id":44801,"animeschedule_id":"zheng-he-1405-mo-hai-xun-zong"}
 {"mal_id":44837,"animeschedule_id":"lu-lin-da-maoxian"}
@@ -17596,7 +17598,7 @@
 {"mal_id":45031,"anilist_id":129589,"kitsu_id":44568,"animeschedule_id":"yoi-kono-tanoshii-christmas"}
 {"mal_id":45040,"anilist_id":129221,"kitsu_id":45285,"animeschedule_id":"tai-yi-xian-mo-lu-ling-fei-ji-3"}
 {"mal_id":45042,"anilist_id":127180,"animeschedule_id":"lengxue-kuang-yan"}
-{"mal_id":45043,"kitsu_id":49163}
+{"mal_id":45043,"kitsu_id":49163,"anisearch_id":13576}
 {"mal_id":45045,"animeschedule_id":"mao-yu-tao-hua-yuan"}
 {"mal_id":45049,"anilist_id":129656,"animeschedule_id":"meishi-da-maoxian"}
 {"mal_id":45050,"anilist_id":129657,"animeschedule_id":"meishi-da-maoxian-2"}
@@ -18170,7 +18172,7 @@
 {"mal_id":49165,"anilist_id":135432,"ann_id":24444,"kitsu_id":44692,"hianime_id":"bright-samurai-soul-17921","anisearch_id":16385,"animeschedule_id":"bright-samurai-soul"}
 {"mal_id":49170,"anilist_id":129239,"kitsu_id":44754,"animeschedule_id":"xinghe-zhizun"}
 {"mal_id":49179,"anilist_id":135515,"ann_id":24451,"kitsu_id":44709,"anisearch_id":16997,"animeschedule_id":"reiwa-no-di-gi-charat"}
-{"mal_id":49182,"anilist_id":106561,"kitsu_id":44776,"animeschedule_id":"zdravstvuite"}
+{"mal_id":49182,"anilist_id":106561,"kitsu_id":44776,"anisearch_id":13041,"animeschedule_id":"zdravstvuite"}
 {"mal_id":49184,"anilist_id":133510,"ann_id":24141,"kitsu_id":46086,"anisearch_id":16475,"animeschedule_id":"gunma-chan"}
 {"mal_id":49189,"anilist_id":135626,"kitsu_id":48975,"animeschedule_id":"shiny-racers"}
 {"mal_id":49194,"anilist_id":148075,"kitsu_id":46956,"animeschedule_id":"yamakagashi"}
@@ -18926,7 +18928,7 @@
 {"mal_id":50963,"anilist_id":144687,"ann_id":26065,"anisearch_id":17110,"animeschedule_id":"delicious-party-precure-yumemiru-okosama-lunch"}
 {"mal_id":50964,"anilist_id":140687,"animeschedule_id":"koufukuron"}
 {"mal_id":50970,"anilist_id":144916,"animeschedule_id":"bukusuta-the-world"}
-{"mal_id":50972,"anilist_id":186750,"ann_id":26314,"animeschedule_id":"mousou-kagaku-series-wandaba-style-mix-juice-no-tsukurikata"}
+{"mal_id":50972,"anilist_id":186750,"ann_id":26314,"anisearch_id":6788,"animeschedule_id":"mousou-kagaku-series-wandaba-style-mix-juice-no-tsukurikata"}
 {"mal_id":50973,"anilist_id":147989,"kitsu_id":46315,"animeschedule_id":"mugen-no-ao"}
 {"mal_id":50980,"kitsu_id":47710}
 {"mal_id":50983,"anisearch_id":20758}
@@ -19564,7 +19566,8 @@
 {"mal_id":52461,"anilist_id":152765,"ann_id":26137,"kitsu_id":46304,"hianime_id":"saving-80000-gold-in-another-world-for-my-retirement-18297","anisearch_id":17549,"animeschedule_id":"rougo-ni-sonaete-isekai-de-8-manmai-no-kinka-wo-tamemasu"}
 {"mal_id":52463,"anilist_id":181831,"animeschedule_id":"madtoy-chatty"}
 {"mal_id":52470,"anisearch_id":13800}
-{"mal_id":52473,"anilist_id":176874,"ann_id":20541,"animeschedule_id":"sore-ike-anpanman-tanoshiku-teasobi-mama-ni-natta-kokin-chan"}
+{"mal_id":52471,"anisearch_id":14273}
+{"mal_id":52473,"anilist_id":176874,"ann_id":20541,"anisearch_id":11668,"animeschedule_id":"sore-ike-anpanman-tanoshiku-teasobi-mama-ni-natta-kokin-chan"}
 {"mal_id":52480,"anilist_id":152677,"ann_id":26119,"anisearch_id":17546,"animeschedule_id":"tantei-wa-mou-shindeiru-season-2"}
 {"mal_id":52481,"anilist_id":152681,"ann_id":26123,"kitsu_id":46276,"anisearch_id":17544,"animeschedule_id":"gimai-seikatsu"}
 {"mal_id":52482,"anilist_id":152682,"ann_id":26120,"kitsu_id":46303,"hianime_id":"sasaki-and-peeps-18763","anisearch_id":17545,"animeschedule_id":"sasaki-to-pii-chan"}
@@ -20028,7 +20031,7 @@
 {"mal_id":53650,"anilist_id":133507,"animeschedule_id":"love-is-an-elevator"}
 {"mal_id":53651,"anilist_id":149039,"animeschedule_id":"ooya-san-to-boku-2"}
 {"mal_id":53652,"anilist_id":149040,"animeschedule_id":"ooya-san-to-boku-3"}
-{"mal_id":53653,"kitsu_id":46767}
+{"mal_id":53653,"kitsu_id":46767,"anisearch_id":13362}
 {"mal_id":53654,"kitsu_id":46768}
 {"mal_id":53655,"anilist_id":157553,"ann_id":26635,"kitsu_id":46775,"anisearch_id":18058,"animeschedule_id":"yomawari-neko"}
 {"mal_id":53658,"anilist_id":118133,"animeschedule_id":"guzu-no-soko"}
@@ -20151,7 +20154,7 @@
 {"mal_id":53888,"anilist_id":158928,"ann_id":26747,"kitsu_id":46874,"hianime_id":"spy-x-family-code-white-19291","anisearch_id":17953,"animeschedule_id":"spy-x-family-the-movie"}
 {"mal_id":53889,"anilist_id":158931,"ann_id":29818,"kitsu_id":46875,"hianime_id":"blue-exorcist-shimane-illuminati-saga-18862","anisearch_id":17955,"animeschedule_id":"ao-no-exorcist-shin-series"}
 {"mal_id":53890,"kitsu_id":47643,"anisearch_id":18101}
-{"mal_id":53893,"anilist_id":128215,"animeschedule_id":"from-north-field"}
+{"mal_id":53893,"anilist_id":128215,"anisearch_id":14943,"animeschedule_id":"from-north-field"}
 {"mal_id":53895,"anilist_id":140615,"animeschedule_id":"seikaku-henkou-school"}
 {"mal_id":53898,"anilist_id":148474,"animeschedule_id":"boku-wa-mirai-no-soccer-senshu"}
 {"mal_id":53899,"anilist_id":148243,"animeschedule_id":"itsumo-no-egao-de"}
@@ -21765,7 +21768,7 @@
 {"mal_id":57588,"anilist_id":152132,"animeschedule_id":"tooryanse-2004"}
 {"mal_id":57589,"anilist_id":176869,"kitsu_id":48465,"animeschedule_id":"ito"}
 {"mal_id":57590,"anilist_id":172016,"ann_id":31079,"anisearch_id":18977,"animeschedule_id":"oshiri-tantei-saraba-itoshiki-aibou-oshiri-yo"}
-{"mal_id":57591,"ann_id":11521}
+{"mal_id":57591,"ann_id":11521,"anisearch_id":3078}
 {"mal_id":57592,"anilist_id":172019,"ann_id":31089,"kitsu_id":48342,"hianime_id":"dr-stone-science-future-19430","anisearch_id":18974,"animeschedule_id":"dr-stone-science-future"}
 {"mal_id":57593,"anilist_id":174749,"animeschedule_id":"hajimete-no-futarikkiri-ryokou"}
 {"mal_id":57594,"anilist_id":174706,"animeschedule_id":"dan-dao-zhizun"}
@@ -23582,7 +23585,7 @@
 {"mal_id":62033,"kitsu_id":50127,"animeschedule_id":"ghost-avenue"}
 {"mal_id":62035,"anilist_id":196063,"animeschedule_id":"obusu-ni-hanataba-wo"}
 {"mal_id":62037,"anilist_id":196064,"anisearch_id":20747,"animeschedule_id":"tsuihou-shiro-madoushi-mini-anime"}
-{"mal_id":62038,"anilist_id":200372,"animeschedule_id":"ootsuchi-kai-monogatari"}
+{"mal_id":62038,"anilist_id":200372,"anisearch_id":17283,"animeschedule_id":"ootsuchi-kai-monogatari"}
 {"mal_id":62039,"anilist_id":194207,"ann_id":36449,"anisearch_id":21134,"animeschedule_id":"pan-dorobou"}
 {"mal_id":62041,"anilist_id":196283,"animeschedule_id":"hihifoo"}
 {"mal_id":62046,"anilist_id":196229,"ann_id":34399,"anisearch_id":20669,"animeschedule_id":"tomica-heroes-jobraver-tokusou-gattai-robo-tv"}
@@ -23640,7 +23643,7 @@
 {"mal_id":62194,"anilist_id":195486}
 {"mal_id":62203,"kitsu_id":50084}
 {"mal_id":62206,"anilist_id":196893,"ann_id":37281}
-{"mal_id":62207,"anilist_id":200377,"animeschedule_id":"xuccess-heaven"}
+{"mal_id":62207,"anilist_id":200377,"anisearch_id":10485,"animeschedule_id":"xuccess-heaven"}
 {"mal_id":62212,"ann_id":17528}
 {"mal_id":62213,"ann_id":17527}
 {"mal_id":62214,"anilist_id":197179}
@@ -24429,7 +24432,7 @@
 {"mal_id":65300,"anilist_id":219265,"anisearch_id":22086,"animeschedule_id":"shibatsuki-bukken"}
 {"mal_id":65302,"anilist_id":219282,"anisearch_id":22087,"animeschedule_id":"bocchi-the-rock-movie-hoshi-no-ashiato"}
 {"mal_id":65312,"anilist_id":219346,"animeschedule_id":"chi-ni-ueta-hanayome-wa-ou-wo-kurau"}
-{"mal_id":65318,"anilist_id":219477,"animeschedule_id":"oshi-ni-amagami"}
+{"mal_id":65318,"anilist_id":219477,"anisearch_id":22090,"animeschedule_id":"oshi-ni-amagami"}
 {"mal_id":65323,"anilist_id":219548,"anisearch_id":22095,"animeschedule_id":"spirit-circle"}
 {"mal_id":65324,"anilist_id":219616,"animeschedule_id":"33-sai-dokushin-onna-kishi-taichou"}
 {"mal_id":65325,"anilist_id":219618,"anisearch_id":22092,"animeschedule_id":"karada-ni-ii-otoko"}
@@ -24504,3 +24507,4 @@
 {"mal_id":65838,"anilist_id":221501,"animeschedule_id":"tensei-shitara-ken-deshita-3"}
 {"mal_id":65840,"anilist_id":221500,"animeschedule_id":"kikansha-no-mahou-wa-tokubetsu-desu-3rd-season"}
 {"mal_id":65841,"animeschedule_id":"gattai-shin-series-2"}
+{"mal_id":65927,"anisearch_id":22191}
