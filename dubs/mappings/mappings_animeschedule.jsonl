@@ -13804,7 +13804,7 @@
 {"mal_id":44047,"animeschedule_id":"tian-huang"}
 {"mal_id":44048,"animeschedule_id":"zetsumetsu-kigu-shun-2020"}
 {"mal_id":44050,"animeschedule_id":"gundam-build-divers-battlogue"}
-{"mal_id":44053,"animeschedule_id":"hua-jianghu-zhi-gui-yexing-part-2"}
+{"mal_id":44053,"animeschedule_id":"hua-jianghu-gui-yexing"}
 {"mal_id":44055,"animeschedule_id":"sasaki-to-miyano"}
 {"mal_id":44056,"animeschedule_id":"tokyo-gambo"}
 {"mal_id":44059,"animeschedule_id":"puparia"}
@@ -14908,7 +14908,7 @@
 {"mal_id":50399,"animeschedule_id":"tian-guan-ci-fu-2"}
 {"mal_id":50400,"animeschedule_id":"wo-jia-da-shixiong-youdian-kaopu"}
 {"mal_id":50401,"animeschedule_id":"hanhua-riji-3"}
-{"mal_id":50403,"animeschedule_id":"liang-bu-yi-2"}
+{"mal_id":50403,"animeschedule_id":"liang-bu-yi-2-part-2"}
 {"mal_id":50404,"animeschedule_id":"xian-wang-de-richang-shenghuo-3"}
 {"mal_id":50405,"animeschedule_id":"tianbao-fuyao-lu-3"}
 {"mal_id":50406,"animeschedule_id":"yuan-long-3"}
@@ -19036,6 +19036,7 @@
 {"mal_id":63801,"animeschedule_id":"ranma-2024-3rd-season"}
 {"mal_id":63802,"animeschedule_id":"mobius-dust"}
 {"mal_id":63807,"animeschedule_id":"mf-ghost-final-season"}
+{"mal_id":63811,"animeschedule_id":"shuiro-no-kamen-part-2"}
 {"mal_id":63813,"animeschedule_id":"danzai-sareta-akuyaku-reijou-wa-gyakkou-shite-kanpeki-na-akujo-wo-mezasu"}
 {"mal_id":63816,"animeschedule_id":"sousou-no-frieren-ougonkyou-hen"}
 {"mal_id":63817,"animeschedule_id":"hell-mode-yarikomizuki-no-gamer-wa-hai-settei-no-isekai-de-musou-suru-2nd-season"}
@@ -19323,10 +19324,15 @@
 {"mal_id":65799,"animeschedule_id":"tank-chair-2nd-season"}
 {"mal_id":65806,"animeschedule_id":"yoku-aru-reijou-tensei-dato-omotta-noni"}
 {"mal_id":65811,"animeschedule_id":"tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-wo-kaijo-dekiru-kedo-nokotta-hitotachi-daijoubu-hangure-hen"}
+{"mal_id":65812,"animeschedule_id":"oshi-no-ichizu-sugiru-shuuchaku-wo-watashi-wa-mada-shiranai"}
 {"mal_id":65815,"animeschedule_id":"tensei-shitara-slime-datta-ken-4th-season-part-3"}
 {"mal_id":65816,"animeschedule_id":"ikkitousen-archetype-advent"}
 {"mal_id":65832,"animeschedule_id":"chikyuu-no-latair-2nd-season"}
 {"mal_id":65838,"animeschedule_id":"tensei-shitara-ken-deshita-3"}
 {"mal_id":65840,"animeschedule_id":"kikansha-no-mahou-wa-tokubetsu-desu-3rd-season"}
 {"mal_id":65841,"animeschedule_id":"gattai-shin-series-2"}
+{"mal_id":65845,"animeschedule_id":"shinigami-san-wa-yomei-hantoshi"}
 {"mal_id":65927,"animeschedule_id":"hotaru-no-yomeiri-2nd-season"}
+{"mal_id":65958,"animeschedule_id":"tensei-shita-daiseijo-wa-seijo-de-aru-koto-wo-hitakakusu-2nd-season"}
+{"mal_id":65959,"animeschedule_id":"black-clover-final-season"}
+{"mal_id":65973,"animeschedule_id":"ao-no-hako-3rd-season"}

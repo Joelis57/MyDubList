@@ -17394,7 +17394,7 @@
 {"mal_id":44047,"anilist_id":122520,"kitsu_id":43781,"animeschedule_id":"tian-huang"}
 {"mal_id":44048,"anilist_id":179778,"anisearch_id":20013,"animeschedule_id":"zetsumetsu-kigu-shun-2020"}
 {"mal_id":44050,"anilist_id":126662,"anisearch_id":15696,"animeschedule_id":"gundam-build-divers-battlogue"}
-{"mal_id":44053,"anilist_id":120268,"animeschedule_id":"hua-jianghu-zhi-gui-yexing-part-2"}
+{"mal_id":44053,"anilist_id":120268,"animeschedule_id":"hua-jianghu-gui-yexing"}
 {"mal_id":44055,"anilist_id":126288,"ann_id":24453,"kitsu_id":44575,"hianime_id":"sasaki-to-miyano-17364","anisearch_id":16249,"animeschedule_id":"sasaki-to-miyano"}
 {"mal_id":44056,"anilist_id":126831,"ann_id":23834,"kitsu_id":43828,"anisearch_id":15779,"animeschedule_id":"tokyo-gambo"}
 {"mal_id":44059,"anilist_id":126287,"kitsu_id":43749,"animeschedule_id":"puparia"}
@@ -18714,7 +18714,7 @@
 {"mal_id":50399,"anilist_id":127976,"kitsu_id":45488,"hianime_id":"heaven-officials-blessing-season-2-18622","anisearch_id":16891,"animeschedule_id":"tian-guan-ci-fu-2"}
 {"mal_id":50400,"anilist_id":141880,"kitsu_id":45522,"animeschedule_id":"wo-jia-da-shixiong-youdian-kaopu"}
 {"mal_id":50401,"anilist_id":132530,"kitsu_id":46645,"animeschedule_id":"hanhua-riji-3"}
-{"mal_id":50403,"anilist_id":141877,"kitsu_id":45539,"animeschedule_id":"liang-bu-yi-2"}
+{"mal_id":50403,"anilist_id":141877,"kitsu_id":45539,"animeschedule_id":"liang-bu-yi-2-part-2"}
 {"mal_id":50404,"anilist_id":141852,"kitsu_id":45524,"hianime_id":"the-daily-life-of-the-immortal-king-3-18199","anisearch_id":17102,"animeschedule_id":"xian-wang-de-richang-shenghuo-3"}
 {"mal_id":50405,"anilist_id":137296,"kitsu_id":45536,"animeschedule_id":"tianbao-fuyao-lu-3"}
 {"mal_id":50406,"anilist_id":141893,"kitsu_id":45531,"animeschedule_id":"yuan-long-3"}
@@ -24159,7 +24159,7 @@
 {"mal_id":63802,"anilist_id":108992,"ann_id":38816,"anisearch_id":15978,"animeschedule_id":"mobius-dust"}
 {"mal_id":63807,"anilist_id":209876,"ann_id":38821,"animeschedule_id":"mf-ghost-final-season"}
 {"mal_id":63810,"anilist_id":209982}
-{"mal_id":63811,"anisearch_id":22035}
+{"mal_id":63811,"anisearch_id":22035,"animeschedule_id":"shuiro-no-kamen-part-2"}
 {"mal_id":63813,"anilist_id":212555,"ann_id":38825,"animeschedule_id":"danzai-sareta-akuyaku-reijou-wa-gyakkou-shite-kanpeki-na-akujo-wo-mezasu"}
 {"mal_id":63816,"anilist_id":209939,"ann_id":38838,"animeschedule_id":"sousou-no-frieren-ougonkyou-hen"}
 {"mal_id":63817,"anilist_id":209983,"ann_id":38839,"anisearch_id":21342,"animeschedule_id":"hell-mode-yarikomizuki-no-gamer-wa-hai-settei-no-isekai-de-musou-suru-2nd-season"}
@@ -24501,11 +24501,15 @@
 {"mal_id":65799,"anilist_id":221356,"animeschedule_id":"tank-chair-2nd-season"}
 {"mal_id":65806,"anilist_id":221430,"animeschedule_id":"yoku-aru-reijou-tensei-dato-omotta-noni"}
 {"mal_id":65811,"anilist_id":221443,"animeschedule_id":"tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-wo-kaijo-dekiru-kedo-nokotta-hitotachi-daijoubu-hangure-hen"}
+{"mal_id":65812,"animeschedule_id":"oshi-no-ichizu-sugiru-shuuchaku-wo-watashi-wa-mada-shiranai"}
 {"mal_id":65815,"anilist_id":221468,"animeschedule_id":"tensei-shitara-slime-datta-ken-4th-season-part-3"}
 {"mal_id":65816,"anilist_id":221470,"anisearch_id":22186,"animeschedule_id":"ikkitousen-archetype-advent"}
 {"mal_id":65832,"animeschedule_id":"chikyuu-no-latair-2nd-season"}
 {"mal_id":65838,"anilist_id":221501,"animeschedule_id":"tensei-shitara-ken-deshita-3"}
 {"mal_id":65840,"anilist_id":221500,"animeschedule_id":"kikansha-no-mahou-wa-tokubetsu-desu-3rd-season"}
 {"mal_id":65841,"animeschedule_id":"gattai-shin-series-2"}
+{"mal_id":65845,"animeschedule_id":"shinigami-san-wa-yomei-hantoshi"}
 {"mal_id":65927,"anilist_id":221606,"anisearch_id":22191,"animeschedule_id":"hotaru-no-yomeiri-2nd-season"}
-{"mal_id":65973,"anisearch_id":22198}
+{"mal_id":65958,"animeschedule_id":"tensei-shita-daiseijo-wa-seijo-de-aru-koto-wo-hitakakusu-2nd-season"}
+{"mal_id":65959,"animeschedule_id":"black-clover-final-season"}
+{"mal_id":65973,"anisearch_id":22198,"animeschedule_id":"ao-no-hako-3rd-season"}
