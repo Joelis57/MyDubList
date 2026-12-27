@@ -39,7 +39,7 @@ If you have an authoritative source to add, please open an issue/PR.
 | Language | Native name | Dubbed |
 |---|---:|---:|
 | English | English | 5660 |
-| Spanish | Español | 3308 |
+| Spanish | Español | 3309 |
 | German | Deutsch | 3153 |
 | French | Français | 2614 |
 | Italian | Italiano | 2479 |
