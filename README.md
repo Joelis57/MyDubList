@@ -46,7 +46,7 @@ If you have an authoritative source to add, please open an issue/PR.
 | Chinese | 中文 | 1943 |
 | Portuguese | Português | 1908 |
 | Korean | 한국어 | 1888 |
-| Tagalog | Tagalog | 856 |
+| Tagalog | Tagalog | 858 |
 | Arabic | العربية | 347 |
 | Polish | Polski | 301 |
 | Hindi | हिन्दी | 238 |
