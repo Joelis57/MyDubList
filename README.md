@@ -43,9 +43,9 @@ If you have an authoritative source to add, please open an issue/PR.
 | German | Deutsch | 3153 |
 | French | Français | 2614 |
 | Italian | Italiano | 2479 |
-| Chinese | 中文 | 1940 |
-| Portuguese | Português | 1907 |
-| Korean | 한국어 | 1886 |
+| Chinese | 中文 | 1943 |
+| Portuguese | Português | 1908 |
+| Korean | 한국어 | 1888 |
 | Tagalog | Tagalog | 856 |
 | Arabic | العربية | 347 |
 | Polish | Polski | 301 |
