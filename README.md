@@ -39,8 +39,8 @@ If you have an authoritative source to add, please open an issue/PR.
 | Language | Native name | Dubbed |
 |---|---:|---:|
 | English | English | 5662 |
-| Spanish | Español | 3311 |
-| German | Deutsch | 3154 |
+| Spanish | Español | 3312 |
+| German | Deutsch | 3155 |
 | French | Français | 2616 |
 | Italian | Italiano | 2481 |
 | Chinese | 中文 | 1943 |
